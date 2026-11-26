@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T17:57:38.314201+00:00",
+  "updated_at": "2026-11-26T17:43:18.182664+00:00",
   "region": "Cornwall",
   "count": 7,
   "sources": [
@@ -22,8 +22,8 @@
     "reserve_policy": "Keep 6-12 months personal living costs in reserve; assess usable cash, working capital and finance/vendor terms before affordability."
   },
   "excluded": {
-    "franchise": 11,
-    "over_cap": 12,
+    "franchise": 10,
+    "over_cap": 13,
     "price_unknown": 0,
     "property_only": 0
   },
