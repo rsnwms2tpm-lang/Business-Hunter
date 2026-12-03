@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T04:26:32.929117+00:00",
+  "updated_at": "2026-12-03T09:00:38.583286+00:00",
   "region": "Cornwall",
-  "count": 8,
+  "count": 7,
   "sources": [
     "Rightbiz",
     "BusinessesForSale",
@@ -22,52 +22,20 @@
     "reserve_policy": "Keep 6-12 months personal living costs in reserve; assess usable cash, working capital and finance/vendor terms before affordability."
   },
   "excluded": {
-    "franchise": 10,
+    "franchise": 11,
     "over_cap": 11,
     "price_unknown": 0,
     "property_only": 0
   },
   "listings": [
     {
-      "id": "businessesforsale-29192670b78a46",
-      "name": "Change Your Life With This Leading Westcountry Franchise",
-      "location": "Cornwall",
-      "type": "",
-      "status": "New",
-      "price": 84000,
-      "priceDisplay": "Asking Price: £84,000",
-      "priceIsRange": false,
-      "priceConfidence": "High",
-      "turnover": 750000,
-      "turnoverDisplay": "Turnover: £500K - £1M",
-      "turnoverIsRange": true,
-      "profit": 175000,
-      "profitDisplay": "Net Profit: £100K - £250K",
-      "profitIsRange": true,
-      "profitMeasure": "Annual net profit",
-      "rent": 0,
-      "employees": 0,
-      "ownerDays": 0,
-      "source": "BusinessesForSale",
-      "url": "https://uk.businessesforsale.com/uk/change-your-life-with-this-leading-westcountry-franchise.aspx",
-      "growth": "Review the full seller description for evidenced growth opportunities.",
-      "risks": "Automated screening data. Verify seller figures, owner role, staffing, tenure and accounts before relying on it.",
-      "notes": "Automatically collected from BusinessesForSale; individual advert URL retained. Seller indicates material owner involvement.",
-      "description": "Whether you live in Cornwall already, or you've been dreaming of a relocation to the westcountry, then this could be the perfect business for you to…",
-      "sellerSignals": [
-        "Seller indicates material owner involvement."
-      ],
-      "isFranchise": false,
-      "acquisitionBand": "Core"
-    },
-    {
       "id": "daltons-aabc92377aeb5b",
       "name": "Contact Seller",
       "location": "Cornwall",
       "type": "",
       "status": "New",
-      "price": 62000,
-      "priceDisplay": "Sale Price: £62,000",
+      "price": 75000,
+      "priceDisplay": "Sale Price: £75,000",
       "priceIsRange": false,
       "priceConfidence": "High",
       "turnover": 120000,
