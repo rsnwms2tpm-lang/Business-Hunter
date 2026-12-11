@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T22:25:14.313214+00:00",
+  "updated_at": "2026-12-11T00:08:05.267763+00:00",
   "region": "Cornwall",
   "count": 8,
   "sources": [
@@ -28,6 +28,38 @@
     "property_only": 0
   },
   "listings": [
+    {
+      "id": "daltons-ce00b5dbf2a54a",
+      "name": "Contact Seller",
+      "location": "Cornwall",
+      "type": "",
+      "status": "New",
+      "price": 45000,
+      "priceDisplay": "Sale Price: £45,000",
+      "priceIsRange": false,
+      "priceConfidence": "High",
+      "turnover": 143000,
+      "turnoverDisplay": "Annual Turnover: £143,000",
+      "turnoverIsRange": false,
+      "profit": 55538,
+      "profitDisplay": "Profit £55,538",
+      "profitIsRange": false,
+      "profitMeasure": "Seller-stated profit",
+      "rent": 0,
+      "employees": 0,
+      "ownerDays": 0,
+      "source": "Daltons",
+      "url": "https://www.daltonsbusiness.com/listing/iconic-restaurant-st-ives-cornwall-20-year-for-sale-DB2643623/#property-schedule-tour-wrap",
+      "growth": "Review the full seller description for evidenced growth opportunities.",
+      "risks": "Automated screening data. Verify seller figures, owner role, staffing, tenure and accounts before relying on it.",
+      "notes": "Automatically collected from Daltons; individual advert URL retained. Advert mentions repeat or recurring customer revenue.",
+      "description": "An exciting opportunity to acquire a well established and highly regarded restaurant in the heart of St Ives, Cornwall. Established over 20 years ago, the restaurant has built a strong reputation, loyal customer following and recognisable brand, receiving national press coverage and industry recognition, including inclusion in The Good Food Guide & Wall Street Journal. Operating as a seasonal, evening-only restaurant for approx 7-8 months of the year, the business offers an attractive lifestyle opportunity for an owner-operator or an experienced hospitality professional looking to take on an established independent restaurant. The business benefits from proven operating systems, an excellent reputation and significant potential for a new owner to develop the offering further, including extending opening periods or exploring additional trading opportunities. The sale includes the goodwill, fixtures and fittings, equipment and established brand. The Freehold property is not included. A rare opportunity to take over a much-loved St Ives restaurant with over two decades of trading history and an established presence in Cornwall’s thriving hospitality market.",
+      "sellerSignals": [
+        "Advert mentions repeat or recurring customer revenue."
+      ],
+      "isFranchise": false,
+      "acquisitionBand": "Core"
+    },
     {
       "id": "daltons-87906976d3ba60",
       "name": "Popular stylish Hair salon",
@@ -119,7 +151,7 @@
       "growth": "Review the full seller description for evidenced growth opportunities.",
       "risks": "Automated screening data. Verify seller figures, owner role, staffing, tenure and accounts before relying on it.",
       "notes": "Automatically collected from Daltons; individual advert URL retained. Advert indicates a flexible or relocatable operating model.",
-      "description": "Leasehold setting. Capacity for 30 children. Ofsted rated Good. Manager run nursery Leasehold day nursery in Cornwall with capacity for 30 children aged 1-5. Manager run setting in a convenient location with good road and rail links. Ofsted rated Good and offering scope to expand provision. Ref: 51085",
+      "description": "Leasehold setting. Capacity for 30 children. Ofsted rated Good. Manager run nursery Ref: 51085",
       "sellerSignals": [
         "Advert indicates a flexible or relocatable operating model."
       ],
@@ -184,42 +216,12 @@
       "growth": "Review the full seller description for evidenced growth opportunities.",
       "risks": "Automated screening data. Verify seller figures, owner role, staffing, tenure and accounts before relying on it.",
       "notes": "Automatically collected from Daltons; individual advert URL retained. Advert indicates a flexible or relocatable operating model.",
-      "description": "Leasehold outreach/mentoring for vulnerable adults. Homelessness, LD/autism, mental health & more. CQC: Good; growth phase; RM can stay short-term. T/O £346,934 Y/E 30/09/2025, adjEBITDA -36,446 Vulnerable adults from age 17 upwards. Mentoring and support in the community and within education settings, undertakes provider-led reviews on behalf of LA and runs a community project in a dementia setting. Growth phase with strong projected income. RM willing to remain for a short handover period. Ref: 50418",
+      "description": "Leasehold outreach/mentoring for vulnerable adults. Homelessness, LD/autism, mental health & more. CQC: Good; growth phase; RM can stay short-term. T/O £346,934 Y/E 30/09/2025, adjEBITDA -36,446 Ref: 50418",
       "sellerSignals": [
         "Advert indicates a flexible or relocatable operating model."
       ],
       "isFranchise": false,
       "acquisitionBand": "Core"
-    },
-    {
-      "id": "daltons-ce00b5dbf2a54a",
-      "name": "Contact Seller",
-      "location": "Cornwall",
-      "type": "",
-      "status": "New",
-      "price": 250000,
-      "priceDisplay": "Sale Price: £250,000",
-      "priceIsRange": false,
-      "priceConfidence": "High",
-      "turnover": 250000,
-      "turnoverDisplay": "Annual Turnover: £250,000",
-      "turnoverIsRange": false,
-      "profit": 330000,
-      "profitDisplay": "adjusted EBITDA £330k",
-      "profitIsRange": false,
-      "profitMeasure": "Adjusted EBITDA",
-      "rent": 0,
-      "employees": 0,
-      "ownerDays": 0,
-      "source": "Daltons",
-      "url": "https://www.daltonsbusiness.com/listing/iconic-restaurant-st-ives-cornwall-20-year-for-sale-DB2643623/#property-schedule-tour-wrap",
-      "growth": "Review the full seller description for evidenced growth opportunities.",
-      "risks": "Automated screening data. Verify seller figures, owner role, staffing, tenure and accounts before relying on it.",
-      "notes": "Automatically collected from Daltons; individual advert URL retained.",
-      "description": "An exciting opportunity to acquire a well established and highly regarded restaurant in the heart of St Ives, Cornwall. Established over 20 years ago, the restaurant has built a strong reputation, loyal customer following and recognisable brand, receiving national press coverage and industry recognition, including inclusion in The Good Food Guide & Wall Street Journal. Operating as a seasonal, evening-only restaurant for approx 7-8 months of the year, the business offers an attractive lifestyle opportunity for an owner-operator or an experienced hospitality professional looking to take on an established independent restaurant. The business benefits from proven operating systems, an excellent reputation and significant potential for a new owner to develop the offering further, including extending opening periods or exploring additional trading opportunities. The sale includes the goodwill, fixtures and fittings, equipment and established brand. The Freehold property is not included. A rare opportunity to take over a much-loved St Ives restaurant with over two decades of trading history and an established presence in Cornwall’s thriving hospitality market.",
-      "sellerSignals": [],
-      "isFranchise": false,
-      "acquisitionBand": "Stretch"
     },
     {
       "id": "businessesforsale-46cfc69cd5c6f6",
