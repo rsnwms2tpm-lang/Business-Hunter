@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:08:05.267763+00:00",
+  "updated_at": "2026-12-12T00:29:09.335476+00:00",
   "region": "Cornwall",
   "count": 8,
   "sources": [
@@ -34,12 +34,12 @@
       "location": "Cornwall",
       "type": "",
       "status": "New",
-      "price": 45000,
-      "priceDisplay": "Sale Price: £45,000",
+      "price": 160000,
+      "priceDisplay": "Sale Price: £160,000",
       "priceIsRange": false,
       "priceConfidence": "High",
-      "turnover": 143000,
-      "turnoverDisplay": "Annual Turnover: £143,000",
+      "turnover": 728000,
+      "turnoverDisplay": "Annual Turnover: £728,000",
       "turnoverIsRange": false,
       "profit": 55538,
       "profitDisplay": "Profit £55,538",
@@ -52,9 +52,10 @@
       "url": "https://www.daltonsbusiness.com/listing/iconic-restaurant-st-ives-cornwall-20-year-for-sale-DB2643623/#property-schedule-tour-wrap",
       "growth": "Review the full seller description for evidenced growth opportunities.",
       "risks": "Automated screening data. Verify seller figures, owner role, staffing, tenure and accounts before relying on it.",
-      "notes": "Automatically collected from Daltons; individual advert URL retained. Advert mentions repeat or recurring customer revenue.",
+      "notes": "Automatically collected from Daltons; individual advert URL retained. Advert indicates a flexible or relocatable operating model. Advert mentions repeat or recurring customer revenue.",
       "description": "An exciting opportunity to acquire a well established and highly regarded restaurant in the heart of St Ives, Cornwall. Established over 20 years ago, the restaurant has built a strong reputation, loyal customer following and recognisable brand, receiving national press coverage and industry recognition, including inclusion in The Good Food Guide & Wall Street Journal. Operating as a seasonal, evening-only restaurant for approx 7-8 months of the year, the business offers an attractive lifestyle opportunity for an owner-operator or an experienced hospitality professional looking to take on an established independent restaurant. The business benefits from proven operating systems, an excellent reputation and significant potential for a new owner to develop the offering further, including extending opening periods or exploring additional trading opportunities. The sale includes the goodwill, fixtures and fittings, equipment and established brand. The Freehold property is not included. A rare opportunity to take over a much-loved St Ives restaurant with over two decades of trading history and an established presence in Cornwall’s thriving hospitality market.",
       "sellerSignals": [
+        "Advert indicates a flexible or relocatable operating model.",
         "Advert mentions repeat or recurring customer revenue."
       ],
       "isFranchise": false,
