@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:29:09.335476+00:00",
+  "updated_at": "2026-12-12T23:04:47.329917+00:00",
   "region": "Cornwall",
   "count": 8,
   "sources": [
@@ -34,12 +34,12 @@
       "location": "Cornwall",
       "type": "",
       "status": "New",
-      "price": 160000,
-      "priceDisplay": "Sale Price: £160,000",
+      "price": 69995,
+      "priceDisplay": "Sale Price: £69,995",
       "priceIsRange": false,
       "priceConfidence": "High",
-      "turnover": 728000,
-      "turnoverDisplay": "Annual Turnover: £728,000",
+      "turnover": 143000,
+      "turnoverDisplay": "Annual Turnover: £143,000",
       "turnoverIsRange": false,
       "profit": 55538,
       "profitDisplay": "Profit £55,538",
