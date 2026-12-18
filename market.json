@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:20:15.761189+00:00",
+  "updated_at": "2026-12-18T13:50:21.652611+00:00",
   "region": "Cornwall",
   "count": 8,
   "sources": [
@@ -22,7 +22,7 @@
     "reserve_policy": "Keep 6-12 months personal living costs in reserve; assess usable cash, working capital and finance/vendor terms before affordability."
   },
   "excluded": {
-    "franchise": 11,
+    "franchise": 10,
     "over_cap": 11,
     "price_unknown": 0,
     "property_only": 0
@@ -34,8 +34,8 @@
       "location": "Cornwall",
       "type": "",
       "status": "New",
-      "price": 15000,
-      "priceDisplay": "Sale Price: £15,000",
+      "price": 85000,
+      "priceDisplay": "Sale Price: £85,000",
       "priceIsRange": false,
       "priceConfidence": "High",
       "turnover": 250000,
