@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:50:21.652611+00:00",
+  "updated_at": "2026-12-19T13:14:10.126565+00:00",
   "region": "Cornwall",
   "count": 8,
   "sources": [
@@ -34,8 +34,8 @@
       "location": "Cornwall",
       "type": "",
       "status": "New",
-      "price": 85000,
-      "priceDisplay": "Sale Price: £85,000",
+      "price": 119000,
+      "priceDisplay": "Sale Price: £119,000",
       "priceIsRange": false,
       "priceConfidence": "High",
       "turnover": 250000,
