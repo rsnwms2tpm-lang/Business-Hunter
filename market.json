@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:32:22.109026+00:00",
+  "updated_at": "2026-12-28T17:45:44.534531+00:00",
   "region": "Cornwall",
   "count": 9,
   "sources": [
@@ -59,6 +59,39 @@
       "acquisitionBand": "Core"
     },
     {
+      "id": "businessesforsale-319d7cdb01ff15",
+      "name": "South West Based Events Brand",
+      "location": "Falmouth, Cornwall",
+      "type": "",
+      "status": "New",
+      "price": 25000,
+      "priceDisplay": "Asking Price: £25,000",
+      "priceIsRange": false,
+      "priceConfidence": "High",
+      "turnover": 150000,
+      "turnoverDisplay": "Turnover: £100K - £200K",
+      "turnoverIsRange": true,
+      "profit": 0,
+      "profitDisplay": "",
+      "profitIsRange": false,
+      "profitMeasure": "Unknown",
+      "rent": 0,
+      "employees": 0,
+      "ownerDays": 0,
+      "source": "BusinessesForSale",
+      "url": "https://uk.businessesforsale.com/uk/south-west-based-events-brand-for-sale.aspx",
+      "growth": "Review the full seller description for evidenced growth opportunities.",
+      "risks": "Automated screening data. Verify seller figures, owner role, staffing, tenure and accounts before relying on it.",
+      "notes": "Automatically collected from BusinessesForSale; individual advert URL retained. Seller indicates material owner involvement. Advert indicates a flexible or relocatable operating model.",
+      "description": "DJ in Cornwall: Established, Award-Winning DJ and Events Agency. This is a rare opportunity to acquire one of Cornwall's most recognised wedding and…",
+      "sellerSignals": [
+        "Seller indicates material owner involvement.",
+        "Advert indicates a flexible or relocatable operating model."
+      ],
+      "isFranchise": false,
+      "acquisitionBand": "Core"
+    },
+    {
       "id": "daltons-87906976d3ba60",
       "name": "Popular stylish Hair salon",
       "location": "Popular stylish Hair salon Truro , Cornwall",
@@ -86,39 +119,6 @@
       "description": "Here we have a ready to walk into and start work stylish hair salon in a fantastic part of the city lots of passing trade on day to day basis All of the equipment comes part of this fantastic opportunity to start your own business or expand your current business Ready to be totally rebranded to suit your business",
       "sellerSignals": [
         "Stock is stated to be additional / at valuation.",
-        "Advert indicates a flexible or relocatable operating model."
-      ],
-      "isFranchise": false,
-      "acquisitionBand": "Core"
-    },
-    {
-      "id": "businessesforsale-319d7cdb01ff15",
-      "name": "South West Based Events Brand",
-      "location": "Falmouth, Cornwall",
-      "type": "",
-      "status": "New",
-      "price": 45000,
-      "priceDisplay": "Asking Price: £45,000",
-      "priceIsRange": false,
-      "priceConfidence": "High",
-      "turnover": 150000,
-      "turnoverDisplay": "Turnover: £100K - £200K",
-      "turnoverIsRange": true,
-      "profit": 0,
-      "profitDisplay": "",
-      "profitIsRange": false,
-      "profitMeasure": "Unknown",
-      "rent": 0,
-      "employees": 0,
-      "ownerDays": 0,
-      "source": "BusinessesForSale",
-      "url": "https://uk.businessesforsale.com/uk/south-west-based-events-brand-for-sale.aspx",
-      "growth": "Review the full seller description for evidenced growth opportunities.",
-      "risks": "Automated screening data. Verify seller figures, owner role, staffing, tenure and accounts before relying on it.",
-      "notes": "Automatically collected from BusinessesForSale; individual advert URL retained. Seller indicates material owner involvement. Advert indicates a flexible or relocatable operating model.",
-      "description": "DJ in Cornwall — Established Wedding Entertainment Agency for Sale. A rare opportunity to acquire one of Cornwall's best-known wedding entertainment…",
-      "sellerSignals": [
-        "Seller indicates material owner involvement.",
         "Advert indicates a flexible or relocatable operating model."
       ],
       "isFranchise": false,
