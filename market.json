@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:16:34.909891+00:00",
+  "updated_at": "2027-01-01T15:48:43.469786+00:00",
   "region": "Cornwall",
   "count": 8,
   "sources": [
@@ -23,8 +23,8 @@
   },
   "excluded": {
     "franchise": 11,
-    "over_cap": 9,
-    "price_unknown": 0,
+    "over_cap": 8,
+    "price_unknown": 1,
     "property_only": 0
   },
   "listings": [
